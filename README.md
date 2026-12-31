@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/mdws-org/emoji-fix/badge)](https://scorecard.dev/viewer/?uri=github.com/mdws-org/emoji-fix)
+
 # Emoji Fix
 
 A Chromium extension for Macs where Brave and other Chromium browsers draw emoji as blank space. It bundles Google's Noto Color Emoji font and applies it to the emoji on every page, including X's chat and reaction picker.
